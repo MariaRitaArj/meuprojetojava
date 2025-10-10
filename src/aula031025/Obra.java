@@ -51,12 +51,7 @@ public abstract class Obra {
          this.valor = valor;
      }
 
-     public boolean aplicarDesconto(double porcentagem) {
-        if(porcentagem > 0.5) {
-            return false;
-        }
-
-        
-     }
+     public abstract boolean aplicarDesconto(double porcentagem);
+     
 
 }
