@@ -40,12 +40,12 @@ public class Teste {
         System.out.println("Titulo: " + obra.getTitulo());
 
         if(obra instanceof Livro) {
-            System.out.println("Vendendo Livro");
+            System.out.println("Vendendo Livro...");
             Livro livroTemp = (Livro) obra;
             System.out.println("URL: " + livroTemp.getTiragem());
 
         } else if (obra instanceof Ebook) {
-            System.out.println("Vendendo Ebook");
+            System.out.println("Vendendo Ebook...");
             Ebook ebookTemp = (Ebook) obra;
             System.out.println("URL: " + ebookTemp.getUrlMarcaDagua());
         }
